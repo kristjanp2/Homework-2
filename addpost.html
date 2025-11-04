@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Post</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="header">
+    <div class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <div class="profile-wrap">
+        <img src="kasutaja.png" alt="Profile" class="profile-icon" />
+        <span class="user-name">Kristjan</span>
+        <div class="profile-menu" role="menu" aria-hidden="true">
+          <span class="menu-line">Kristjan</span>
+          <span class="menu-line">kristjan@hotmail.com</span>
+          <a href="login.html">Logout</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="posts">
+    <form action="index.html" method="get" id="postForm">
+      <label for="postBody">Post body</label><br />
+      <textarea id="postBody" name="postBody" rows="4"></textarea><br /><br />
+      <label for="fileUpload">Select file</label><br />
+      <input type="file" id="fileUpload" name="fileUpload" /><br /><br />
+      <button type="submit" class="btn">Create post</button>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

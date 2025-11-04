@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="header">
+    <div class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <div class="profile-wrap">
+        <img src="kasutaja.png" alt="Profile" class="profile-icon" />
+        <span class="user-name">Kristjan</span>
+        <div class="profile-menu" role="menu" aria-hidden="true">
+          <span class="menu-line">Kristjan</span>
+          <span class="menu-line">kristjan@hotmail.com</span>
+          <a href="login.html">Logout</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="posts">
+    <h2>Welcome to the community sports wall</h2>
+    <form action="index.html" method="get">
+      <label>Email</label><br />
+      <input type="email" name="email" /><br /><br />
+      <label>Password</label><br />
+      <input type="password" name="password" /><br /><br />
+      <button type="submit" class="btn">Log in</button>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
